@@ -1,0 +1,2 @@
+#define IDR_MENU_HTML 101
+#define IDR_LAUNCHER_HTML 102
